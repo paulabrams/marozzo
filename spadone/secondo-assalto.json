@@ -117,27 +117,22 @@
       "title": "Prima parte",
       "source": "filmed",
       "note": "Three short half cuts are shown. In stretta measure you should also try them at the half sword (megia spada), gripping the ricasso with your right hand.",
-      "marks": {"drop": ["intrare"], "add": [["intrare", 1, 7], ["mezza", 9, 15], ["intrare", 17, 17]]},
+      "marks": {"drop": ["intrare"], "add": [["intrare", 1, 5], ["mezza", 7, 13], ["intrare", 15, 15]]},
       "steps": [
         "testa",
         [
-          "Falso dritto tondo",
-          "horizontal cut with the false edge, hands high"
-        ],
-        "gin",
-        [
-          "Loop back through guardia di testa",
-          "a small loop, hands high"
-        ],
-        "testa",
-        [
-          "Falso manco tondo, insieme",
-          "turn the hands, false edge back across, hands high"
+          "Falso dritto, crossed",
+          "over and down at his face"
         ],
         "faccia",
         [
-          "Mandritto tondo to the leg",
-          "right foot steps forward"
+          "Falso manco, insieme",
+          "back at his face"
+        ],
+        "faccia",
+        [
+          "Uncross into a mandritto tondo to the leg",
+          "right foot passes forward"
         ],
         "gin",
         [
@@ -230,7 +225,7 @@
         ],
         "gil",
         [
-          "Ponta incrociata, your false edge on his true edge",
+          "Ponta incrosata, your false edge on his true edge",
           "right foot passes a gran passo forward"
         ],
         [
@@ -339,7 +334,7 @@
         ],
         "pdfa",
         [
-          "Ponta incrociata outside his right side, true edge on his false",
+          "Ponta incrosiata outside his right side, true edge on his false",
           "left foot passes strongly to his right side, right foot follows"
         ],
         [
@@ -422,7 +417,7 @@
         ],
         "pdfst",
         [
-          "He attacks: defend with a thrust, kick to the stomach, roverso di mezza spada",
+          "He attacks: defend with a thrust, kick to the stomach, roverso di megia spada",
           "left foot passes, right foot kicks, then right foot passes back"
         ],
         "cld",
@@ -452,7 +447,7 @@
         ],
         "gil",
         [
-          "Falseggiare, back to testa; he attacks: mezzo tempo, roverso"
+          "Falseggiare, back to testa; he attacks: megio tempo, roverso"
         ],
         "testa",
         [
@@ -564,7 +559,7 @@
         ],
         "pdfs",
         [
-          "Feint mezzo mandritto to the face; he raises: roverso trivellato, ponta impuntata",
+          "Feint megio mandritto to the face; he raises: roverso trivellato, ponta impuntata",
           "right foot passes to his left, left foot passes across, right foot passes strongly forward"
         ],
         "gin",
@@ -612,7 +607,7 @@
               "left foot passes forward"
             ],
             [
-              "Presa, or roverso di mezza spada; if he retreats, mandritto to the leg",
+              "Presa, or roverso di megia spada; if he retreats, mandritto to the leg",
               "right foot passes forward"
             ]
           ]

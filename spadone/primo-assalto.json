@@ -6,34 +6,118 @@
   "subtitle": "Achille Marozzo, Opera Nova (Modena, 1536), Book III, chapter 161",
   "refrain": "The closing refrain: roverso fendente into coda longa e alta; draw the left foot back to the right and parry in guardia di croce, point to the face; right foot two spans back, rising falso to the hands, settle in porta di ferro alta.",
   "guards": {
-    "testa": ["Guardia di testa", "high"],
-    "pdfa": ["Porta di ferro alta", "pdf"],
-    "pdfl": ["Porta di ferro larga", "pdf"],
-    "pdfs": ["Cinghiara porta di ferro stretta", "pdf"],
-    "cpdf": ["Cinghiara porta di ferro", "pdf"],
-    "cpdfa": ["Cinghiara porta di ferro alta", "pdf"],
-    "cla": ["Coda longa e alta", "high"],
-    "cld": ["Coda longa e distesa", "high"],
-    "croce": ["Guardia di croce", "high"],
-    "consentire": ["Hands high, point low", "high"],
-    "crocer": ["Guardia di croce", "high"],
-    "testar": ["Guardia di testa in largo passo", "high"],
-    "testal": ["Guardia di testa in largo passo", "high"],
-    "crocef": ["Guardia di croce", "high"],
-    "crocerf": ["Guardia di croce (non in largo passo)", "high"],
-    "facciaf": ["Guardia di faccia", "high"],
-    "ginf": ["Guardia d'intrare (non in largo passo)", "intrare"],
-    "pdfaf": ["Porta di ferro alta", "pdf"],
-    "faccia": ["Guardia di faccia", "high"],
-    "gil": ["Guardia d'intrare in largo passo", "intrare"],
-    "gin": ["Guardia d'intrare (non in largo passo)", "intrare"],
-    "piede": ["Guardia di piede", "low"],
-    "spallas": ["Guardia di spalla", "high"],
-    "faccial": ["Guardia di faccia in largo passo", "high"],
-    "pdfst": ["Porta di ferro stretta", "pdf"],
-    "cpdfl": ["Cinghiara porta di ferro larga", "pdf"],
-    "beccesa": ["Becca cesa", "high"],
-    "becpos": ["Becca possa", "high"]
+    "testa": [
+      "Guardia di testa",
+      "high"
+    ],
+    "pdfa": [
+      "Porta di ferro alta",
+      "pdf"
+    ],
+    "pdfl": [
+      "Porta di ferro larga",
+      "pdf"
+    ],
+    "pdfs": [
+      "Cinghiara porta di ferro stretta",
+      "pdf"
+    ],
+    "cpdf": [
+      "Cinghiara porta di ferro",
+      "pdf"
+    ],
+    "cpdfa": [
+      "Cinghiara porta di ferro alta",
+      "pdf"
+    ],
+    "cla": [
+      "Coda longa e alta",
+      "high"
+    ],
+    "cld": [
+      "Coda longa e distesa",
+      "high"
+    ],
+    "croce": [
+      "Guardia di croce",
+      "high"
+    ],
+    "consentire": [
+      "Hands high, point low",
+      "high"
+    ],
+    "crocer": [
+      "Guardia di croce",
+      "high"
+    ],
+    "testar": [
+      "Guardia di testa in largo passo",
+      "high"
+    ],
+    "testal": [
+      "Guardia di testa in largo passo",
+      "high"
+    ],
+    "crocef": [
+      "Guardia di croce",
+      "high"
+    ],
+    "crocerf": [
+      "Guardia di croce (non in largo passo)",
+      "high"
+    ],
+    "facciaf": [
+      "Guardia di faccia",
+      "high"
+    ],
+    "ginf": [
+      "Guardia d'intrare (non in largo passo)",
+      "intrare"
+    ],
+    "pdfaf": [
+      "Porta di ferro alta",
+      "pdf"
+    ],
+    "faccia": [
+      "Guardia di faccia",
+      "high"
+    ],
+    "gil": [
+      "Guardia d'intrare in largo passo",
+      "intrare"
+    ],
+    "gin": [
+      "Guardia d'intrare (non in largo passo)",
+      "intrare"
+    ],
+    "piede": [
+      "Guardia di piede",
+      "low"
+    ],
+    "spallas": [
+      "Guardia di spalla",
+      "high"
+    ],
+    "faccial": [
+      "Guardia di faccia in largo passo",
+      "high"
+    ],
+    "pdfst": [
+      "Porta di ferro stretta",
+      "pdf"
+    ],
+    "cpdfl": [
+      "Cinghiara porta di ferro larga",
+      "pdf"
+    ],
+    "beccesa": [
+      "Becca cesa",
+      "high"
+    ],
+    "becpos": [
+      "Becca possa",
+      "high"
+    ]
   },
   "parts": [
     {
@@ -41,16 +125,25 @@
       "title": "Prima parte",
       "steps": [
         "testa",
-        ["Feint a falso impuntato outside his sword", "left foot passes forward"],
+        [
+          "Feint a falso impuntato outside his sword",
+          "left foot passes forward"
+        ],
         "faccial",
-        ["Mandritto to the head with a tramazzone", "right foot passes forward"],
+        [
+          "Mandritto to the head with a tramazzone",
+          "right foot passes forward"
+        ],
         "pdfl",
         [
           "He attacks: parry with the true edge, thrust to his face",
           "right foot steps across in front of the left"
         ],
         "faccia",
-        ["Roverso fendente to the head", "left foot passes to his right side"],
+        [
+          "Roverso fendente to the head",
+          "left foot passes to his right side"
+        ],
         "cla",
         [
           "He attacks again: cross the arms, point to his face",
@@ -65,10 +158,20 @@
       ],
       "source": "filmed",
       "marks": {
-        "drop": ["leadin"],
+        "drop": [
+          "leadin"
+        ],
         "add": [
-          ["fallaci", 1, 3],
-          ["parato", 7, 7]
+          [
+            "fallaci",
+            1,
+            3
+          ],
+          [
+            "parato",
+            7,
+            7
+          ]
         ]
       }
     },
@@ -88,9 +191,15 @@
           "right foot passes to his left side, left foot steps in behind"
         ],
         "pdfst",
-        ["Then a tramazzone", "left foot passes forward"],
+        [
+          "Then a tramazzone",
+          "left foot passes forward"
+        ],
         "cpdf",
-        ["He attacks: parry in croce", "left foot steps back to the right"],
+        [
+          "He attacks: parry in croce",
+          "left foot steps back to the right"
+        ],
         "crocef",
         [
           "Rising falso to the hands",
@@ -100,8 +209,16 @@
       ],
       "source": "filmed",
       "marks": {
-        "drop": ["thrust"],
-        "add": [["thrust", 3, 5]]
+        "drop": [
+          "thrust"
+        ],
+        "add": [
+          [
+            "thrust",
+            3,
+            5
+          ]
+        ]
       }
     },
     {
@@ -114,9 +231,15 @@
           "left foot steps up to the right, feet together"
         ],
         "pdfaf",
-        ["Mandritto tondo to the legs", "right foot steps strongly forward"],
+        [
+          "Mandritto tondo to the legs",
+          "right foot steps strongly forward"
+        ],
         "pdfl",
-        ["Recover, point to his face", "right foot steps back beside the left"],
+        [
+          "Recover, point to his face",
+          "right foot steps back beside the left"
+        ],
         "facciaf",
         [
           "He takes the bait: feign the parry, void",
@@ -124,7 +247,10 @@
           "left foot steps to his right side"
         ],
         "cla",
-        ["Defend", "left foot steps back to the right"],
+        [
+          "Defend",
+          "left foot steps back to the right"
+        ],
         "crocef",
         [
           "Rising falso dritto to the hands",
@@ -134,7 +260,13 @@
       ],
       "source": "filmed",
       "marks": {
-        "add": [["urto", 1, 3]]
+        "add": [
+          [
+            "urto",
+            1,
+            3
+          ]
+        ]
       }
     },
     {
@@ -142,24 +274,44 @@
       "title": "Quarta parte",
       "steps": [
         "pdfa",
-        ["Tramazzoncello", "left foot passes to his right side"],
+        [
+          "Tramazzoncello",
+          "left foot passes to his right side"
+        ],
         "pdfs",
         [
           "Thrust in falsata outside, over his sword, to his left temple",
           "mandritto tondo to the legs"
         ],
         "cpdfl",
-        ["Tira e intra", "cut the mandritto tondo all the way up to intrare"],
+        [
+          "Tira e intra",
+          "cut the mandritto tondo all the way up to intrare"
+        ],
         "gil",
-        ["Crossed thrust over his sword to the face, inside on his left side", "right foot passes forward"],
+        [
+          "Crossed thrust over his sword to the face, inside on his left side",
+          "right foot passes forward"
+        ],
         "beccesa",
-        ["He beats it inward: half mandritto to his right leg"],
+        [
+          "He beats it inward: half mandritto to his right leg"
+        ],
         "pdfl",
-        ["Parry with the true edge", "right foot steps back beside the left"],
+        [
+          "Parry with the true edge",
+          "right foot steps back beside the left"
+        ],
         "facciaf",
-        ["Roverso fendente", "left foot steps to his right side"],
+        [
+          "Roverso fendente",
+          "left foot steps to his right side"
+        ],
         "cla",
-        ["Defend", "left foot steps back to the right"],
+        [
+          "Defend",
+          "left foot steps back to the right"
+        ],
         "crocef",
         [
           "Rising falso dritto to the hands",
@@ -168,18 +320,42 @@
         "pdfa"
       ],
       "source": "filmed",
-      "marks": {"drop": ["intrare"], "add": [["intrare", 3, 5], ["thrust", 7, 9]]}
+      "marks": {
+        "drop": [
+          "intrare"
+        ],
+        "add": [
+          [
+            "intrare",
+            3,
+            5
+          ],
+          [
+            "thrust",
+            7,
+            9
+          ]
+        ]
+      }
     },
     {
       "n": 5,
       "title": "Quinta parte",
       "steps": [
         "pdfa",
-        ["Tramazzone beating his sword", "left foot passes to his right side"],
+        [
+          "Tramazzone beating his sword",
+          "left foot passes to his right side"
+        ],
         "pdfs",
-        ["Thrust in falso over his sword to his face"],
+        [
+          "Thrust in falso over his sword to his face"
+        ],
         "cpdfa",
-        ["He beats it: rising roverso ridoppio to the arms", "left foot steps strongly forward again"],
+        [
+          "He beats it: rising roverso ridoppio to the arms",
+          "left foot steps strongly forward again"
+        ],
         "becpos",
         [
           "Presa with the left hand",
@@ -212,14 +388,26 @@
       "title": "Sesta parte",
       "steps": [
         "gil",
-        ["Falso manco tondo", "turn the hands, false edge across, hands high", "right foot passes strongly forward"],
-        "faccia",
+        [
+          "Rotate up into guardia di testa",
+          "hands high, without stopping"
+        ],
+        "testal",
+        [
+          "Falso manco",
+          "false edge over and across",
+          "right foot passes strongly forward"
+        ],
+        "gin",
         [
           "Feign a tramazzone to his head",
           "left foot passes toward his right side"
         ],
         "cpdfa",
-        ["Then let a roverso drop to his leg", "carry it through"],
+        [
+          "Then let a roverso drop to his leg",
+          "carry it through"
+        ],
         "cld",
         [
           "Overhand crossed thrust to his face",
@@ -235,7 +423,16 @@
       "source": "filmed",
       "marks": {
         "add": [
-          ["vista", 3, 5]
+          [
+            "vista",
+            5,
+            7
+          ],
+          [
+            "sopramano",
+            9,
+            11
+          ]
         ]
       }
     },
@@ -244,19 +441,39 @@
       "title": "Settima parte",
       "steps": [
         "pdfa",
-        ["Crossed thrust outside his sword to his left temple", "left foot passes to his right side"],
+        [
+          "Crossed thrust outside his sword to his left temple",
+          "left foot passes to his right side"
+        ],
         "cla",
-        ["He opens: rising falso dritto to the hands", "right foot passes to his left side"],
+        [
+          "He opens: rising falso dritto to the hands",
+          "right foot passes to his left side"
+        ],
         "pdfst",
-        ["Then a tramazzone", "left foot passes to his right side"],
+        [
+          "Then a tramazzone",
+          "left foot passes to his right side"
+        ],
         "pdfs",
-        ["Falso manco, withdraw the arms", "left foot passes behind the right"],
+        [
+          "Falso manco, withdraw the arms",
+          "left foot passes behind the right"
+        ],
         "pdfa"
       ],
       "source": "filmed",
       "marks": {
-        "drop": ["thrust"],
-        "add": [["thrust", 3, 5]]
+        "drop": [
+          "thrust"
+        ],
+        "add": [
+          [
+            "thrust",
+            3,
+            5
+          ]
+        ]
       }
     },
     {
@@ -269,18 +486,29 @@
           "left foot steps up to the right, feet together"
         ],
         "pdfaf",
-        ["Mandritto tondo to the head", "right foot steps strongly forward"],
+        [
+          "Mandritto tondo to the head",
+          "right foot steps strongly forward"
+        ],
         "faccia",
-        ["Mandritto tondo to the leg"],
+        [
+          "Mandritto tondo to the leg"
+        ],
         "pdfl",
         [
           "Tira e intra, arms extended",
           "right foot steps back beside the left"
         ],
         "ginf",
-        ["Roverso fendente to the head", "left foot steps to his right side"],
+        [
+          "Roverso fendente to the head",
+          "left foot steps to his right side"
+        ],
         "cla",
-        ["Thrust to the face", "left foot steps back to the right"],
+        [
+          "Thrust to the face",
+          "left foot steps back to the right"
+        ],
         "crocef",
         [
           "Rising falso with the leg lifted",
@@ -290,8 +518,16 @@
       ],
       "source": "filmed",
       "marks": {
-        "drop": ["intrare"],
-        "add": [["intrare", 3, 5]]
+        "drop": [
+          "intrare"
+        ],
+        "add": [
+          [
+            "intrare",
+            3,
+            5
+          ]
+        ]
       }
     },
     {
@@ -311,11 +547,20 @@
           "mandritto sgualembrato to the face, tramazzone",
           "right foot passes forward"
         ],
-        ["Parry", "right foot steps back to the left"],
+        [
+          "Parry",
+          "right foot steps back to the left"
+        ],
         "facciaf",
-        ["Roverso fendente to the head", "left foot steps to his right side"],
+        [
+          "Roverso fendente to the head",
+          "left foot steps to his right side"
+        ],
         "cla",
-        ["Thrust to the face", "left foot steps back to the right"],
+        [
+          "Thrust to the face",
+          "left foot steps back to the right"
+        ],
         "crocef",
         [
           "Rising falso to the hands",
@@ -330,25 +575,52 @@
       "title": "Decima e ultima parte",
       "steps": [
         "pdfa",
-        ["Embellish: raise the hands, point low, and yield", "right foot passes back behind the left"],
+        [
+          "Embellish: raise the hands, point low, and yield",
+          "right foot passes back behind the left"
+        ],
         "consentire",
-        ["Right turn: roverso ridoppio"],
+        [
+          "Right turn: roverso ridoppio"
+        ],
         "testar",
-        ["In the same tempo, the sword returns", "left foot steps back to the right"],
+        [
+          "In the same tempo, the sword returns",
+          "left foot steps back to the right"
+        ],
         "crocer",
-        ["Left turn", "left foot steps out to the left side"],
+        [
+          "Left turn",
+          "left foot steps out to the left side"
+        ],
         "gil",
-        ["Crossed thrust to the face, inside toward his right side, false edge on his true"],
-        "becpos",
-        ["He beats it out: half mandritto to his right leg", "left foot steps across to the left"],
+        [
+          "Crossed thrust to the face, inside toward his right side, false edge on his true"
+        ],
+        "cla",
+        [
+          "He beats it out: half mandritto to his right leg",
+          "left foot steps across to the left"
+        ],
         "cpdfl",
-        ["Roverso sgualembrato to his right side", "right foot follows behind the left"],
+        [
+          "Roverso sgualembrato to his right side",
+          "right foot follows behind the left"
+        ],
         "pdfs",
-        ["Fugge e cruove to cover"],
+        [
+          "Fugge e cruove to cover"
+        ],
         "cpdfa",
-        ["Brandish the sword", "left foot passes behind the right"],
+        [
+          "Brandish the sword",
+          "left foot passes behind the right"
+        ],
         "testa",
-        ["Mandritto", "right foot passes behind the left"],
+        [
+          "Mandritto",
+          "right foot passes behind the left"
+        ],
         "spallas",
         [
           "Right turn, left foot back to the right; left turn, great step",
@@ -358,8 +630,21 @@
       ],
       "source": "filmed",
       "marks": {
-        "drop": ["turns"],
-        "add": [["consentire", 3, 7], ["thrust", 9, 11]]
+        "drop": [
+          "turns"
+        ],
+        "add": [
+          [
+            "consentire",
+            3,
+            7
+          ],
+          [
+            "thrust",
+            9,
+            11
+          ]
+        ]
       }
     }
   ]
