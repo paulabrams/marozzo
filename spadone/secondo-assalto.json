@@ -82,6 +82,14 @@
       "Guardia di faccia",
       "high"
     ],
+    "facciax": [
+      "Through faccia, pommel left",
+      "high"
+    ],
+    "testa8": [
+      "Guardia di testa",
+      "high"
+    ],
     "gombito": [
       "Guardia di gombito",
       "high"
@@ -117,22 +125,44 @@
       "title": "Prima parte",
       "source": "filmed",
       "note": "Three short half cuts are shown. In stretta measure you should also try them at the half sword (megia spada), gripping the ricasso with your right hand.",
-      "marks": {"drop": ["intrare"], "add": [["intrare", 1, 5], ["mezza", 7, 13], ["intrare", 15, 15]]},
+      "marks": {
+        "drop": [
+          "intrare"
+        ],
+        "add": [
+          [
+            "intrare",
+            1,
+            5
+          ],
+          [
+            "mezza",
+            7,
+            13
+          ],
+          [
+            "intrare",
+            15,
+            15
+          ]
+        ]
+      },
       "steps": [
         "testa",
         [
-          "Falso dritto, crossed",
-          "over and down at his face"
+          "Falso dritto,",
+          "thumb under, the blade a roof",
+          "left foot passes"
+        ],
+        "gil",
+        [
+          "Falso manco,",
+          "pommel left, a cut"
         ],
         "faccia",
         [
-          "Falso manco, insieme",
-          "back at his face"
-        ],
-        "faccia",
-        [
-          "Uncross into a mandritto tondo to the leg",
-          "right foot passes forward"
+          "Mandritto tondo to the leg",
+          "right foot passes forward, then draws back a little"
         ],
         "gin",
         [
@@ -167,7 +197,11 @@
       "source": "filmed",
       "marks": {
         "add": [
-          ["pontamandritto", 1, 2]
+          [
+            "pontamandritto",
+            1,
+            2
+          ]
         ]
       },
       "steps": [
@@ -362,7 +396,11 @@
       "source": "text",
       "marks": {
         "add": [
-          ["pontamandritto", 13, 14]
+          [
+            "pontamandritto",
+            13,
+            14
+          ]
         ]
       },
       "steps": [

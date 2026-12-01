@@ -126,7 +126,8 @@
       "steps": [
         "testa",
         [
-          "Feint a falso impuntato outside his sword",
+          "Falso impuntato: a roverso begun,",
+          "pommel left, thrust outside his sword",
           "left foot passes forward"
         ],
         "faccial",
@@ -388,23 +389,20 @@
       "steps": [
         "gil",
         [
-          "Rotate up into guardia di testa",
-          "hands high, without stopping"
-        ],
-        "testal",
-        [
-          "Falso manco",
-          "false edge over and across",
+          "Falso manco: a roverso tondo turned over",
+          "pommel to your left, onto the false edge",
           "right foot passes strongly forward"
         ],
         "gin",
         [
-          "Feign a tramazzone to his head",
+          "Feign an outside tramazzone to his head",
+          "from your right, right fingers up",
           "left foot passes toward his right side"
         ],
         "cpdfa",
         [
           "Then let a roverso drop to his leg",
+          "pommel under your arm to your right",
           "carry it through"
         ],
         "cld",
@@ -424,13 +422,13 @@
         "add": [
           [
             "vista",
-            5,
-            7
+            3,
+            5
           ],
           [
             "sopramano",
-            9,
-            11
+            7,
+            9
           ]
         ]
       }
