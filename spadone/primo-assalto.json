@@ -132,7 +132,7 @@
         ],
         "faccial",
         [
-          "Mandritto to the head as a tramazzone",
+          "Wheeling mandritto to the head",
           "right foot passes forward"
         ],
         "pdfl",
@@ -236,7 +236,7 @@
           "Mandritto tondo to the legs",
           "right foot steps strongly forward"
         ],
-        "pdfl",
+        "pdfst",
         [
           "Recover, point to his face",
           "right foot steps back beside the left"
@@ -276,12 +276,12 @@
       "steps": [
         "pdfa",
         [
-          "Tramazzoncello",
+          "Tramazzoncello beats his sword to your left, false edge",
           "left foot passes to his right side"
         ],
         "pdfs",
         [
-          "Thrust in falsata outside, over his sword, to his left temple"
+          "Thrust in falso outside, above his sword, to his left temple"
         ],
         "cpdfa",
         [
@@ -341,15 +341,24 @@
     {
       "n": 5,
       "title": "Quinta parte",
+      "marks": {
+        "add": [
+          [
+            "falsata",
+            1,
+            3
+          ]
+        ]
+      },
       "steps": [
         "pdfa",
         [
-          "Tramazzone beating his sword",
+          "Tramazzone beats his sword to your left, false edge",
           "left foot passes to his right side"
         ],
         "pdfs",
         [
-          "Thrust in falso over his sword to his face"
+          "Thrust in falso above his sword, same thumb grip"
         ],
         "cpdfa",
         [
@@ -359,7 +368,7 @@
         "becpos",
         [
           "Presa with the left hand",
-          "or: mandritto to the head as a tramazzone",
+          "or: wheeling mandritto from crossed arms",
           "right foot passes to his left side"
         ],
         "pdfl",
