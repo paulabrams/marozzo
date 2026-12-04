@@ -114,6 +114,14 @@
       "Becca cesa",
       "high"
     ],
+    "clax": [
+      "Coda longa e alta (ponta incrosiata)",
+      "high"
+    ],
+    "clarf": [
+      "Coda longa e stretta (ponta incrosiata)",
+      "high"
+    ],
     "becpos": [
       "Becca possa",
       "high"
@@ -186,7 +194,7 @@
           "crossed thrust to the face",
           "left foot passes strongly forward"
         ],
-        "cla",
+        "clax",
         [
           "He takes the bait: rising falso to his right hand",
           "right foot passes to his left side, left foot steps in behind"
@@ -293,7 +301,7 @@
           "Crossed thrust over his sword to the face, inside on his left side",
           "right foot passes forward"
         ],
-        "beccesa",
+        "clarf",
         [
           "He beats it inward: half mandritto to his right leg"
         ],
@@ -422,7 +430,7 @@
         "crocerf",
         [
           "Half turn of the hands",
-          "continue to push forward"
+          "settle into porta di ferro alta"
         ],
         "pdfa"
       ],
@@ -451,7 +459,7 @@
           "Crossed thrust outside his sword to his left temple",
           "left foot passes to his right side"
         ],
-        "cla",
+        "clax",
         [
           "He opens: rising falso dritto to the hands",
           "right foot passes to his left side"
@@ -603,7 +611,7 @@
         [
           "Crossed thrust to the face, inside toward his right side, false edge on his true"
         ],
-        "cla",
+        "clax",
         [
           "He beats it out: half mandritto to his right leg",
           "left foot steps across to the left"
