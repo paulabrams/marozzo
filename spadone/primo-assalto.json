@@ -552,9 +552,18 @@
         "pdfa",
         [
           "Crossed thrust outside his sword to the face",
-          "uncross the arms over his sword",
-          "dritto traversato across the throat or face, with a tramazzone",
-          "left foot passes to his right side, right foot passes forward, then right foot passes a great step back"
+          "left foot passes to his right side"
+        ],
+        "clax",
+        [
+          "Uncross the arms over his sword",
+          "dritto traversato across the throat or face",
+          "right foot passes forward"
+        ],
+        "faccia",
+        [
+          "A tramazzone with it",
+          "right foot passes a great step back"
         ],
         "pdfs",
         [
@@ -562,6 +571,7 @@
           "mandritto sgualembrato to the face, tramazzone",
           "right foot passes forward"
         ],
+        "pdfl",
         [
           "Parry",
           "right foot steps back to the left"
@@ -583,7 +593,19 @@
         ],
         "pdfa"
       ],
-      "source": "filmed"
+      "source": "filmed",
+      "marks": {
+        "drop": [
+          "thrust"
+        ],
+        "add": [
+          [
+            "thrust",
+            3,
+            5
+          ]
+        ]
+      }
     },
     {
       "n": 10,
