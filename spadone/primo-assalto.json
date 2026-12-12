@@ -71,6 +71,10 @@
       "Guardia di faccia",
       "high"
     ],
+    "facciad": [
+      "Guardia di faccia",
+      "high"
+    ],
     "ginf": [
       "Guardia d'intrare (non in largo passo)",
       "intrare"
@@ -147,9 +151,9 @@
         "pdfl",
         [
           "He attacks: parry with the true edge, thrust to his face",
-          "right foot steps across in front of the left"
+          "right foot steps diagonally forward to the left"
         ],
-        "faccia",
+        "facciad",
         [
           "Roverso fendente to the head",
           "left foot passes to his right side"
@@ -367,7 +371,7 @@
         ],
         "pdfs",
         [
-          "Thrust in falso above his sword, same thumb grip"
+          "Thrust in falso above his sword, same grip"
         ],
         "cpdfa",
         [
