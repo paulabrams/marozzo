@@ -61,7 +61,7 @@ cleaned or redrawn. Where the book prints one woodblock twice, it is here twice.
 <h2 id="book-iii">Book III</h2>
 <div class="grid">
 <a href="woodcuts/marozzo-31-book-iii-frontispiece.jpg" target="_blank"><img src="woodcuts/t/marozzo-31-book-iii-frontispiece.jpg" width="440" height="586" loading="lazy" alt="Woodcut on page image 127"><span class="at">image 127</span></a>
-<a href="woodcuts/marozzo-32-spada-e-pugnale.jpg" target="_blank"><img src="woodcuts/t/marozzo-32-spada-e-pugnale.jpg" width="440" height="466" loading="lazy" alt="Il potrebe essere alcune persone che si maravigliarebeno a trovar questa figura in questo loco …"><span class="cap">Il potrebe essere alcune persone che si maravigliarebeno a trovar questa figura in questo loco …</span><span class="at">image 133</span></a>
+<a href="woodcuts/marozzo-32-spada-e-pugnale.jpg" target="_blank"><img src="woodcuts/t/marozzo-32-spada-e-pugnale.jpg" width="440" height="466" loading="lazy" alt="Cinghiara porta di ferro stretta e becha cesa"><span class="cap">Cinghiara porta di ferro stretta e becha cesa</span><span class="at">image 133</span></a>
 <a href="woodcuts/marozzo-31-book-iii-frontispiece-repeat-p00134.jpg" target="_blank"><img src="woodcuts/t/marozzo-31-book-iii-frontispiece-repeat-p00134.jpg" width="440" height="587" loading="lazy" alt="Woodcut on page image 134"><span class="at">image 134, same woodblock as page 127</span></a>
 <a href="woodcuts/marozzo-33-terzo-assalto.jpg" target="_blank"><img src="woodcuts/t/marozzo-33-terzo-assalto.jpg" width="440" height="570" loading="lazy" alt="Woodcut on page image 143"><span class="at">image 143</span></a>
 <a href="woodcuts/marozzo-34-cinghiara-porta-di-ferro-stretta.jpg" target="_blank"><img src="woodcuts/t/marozzo-34-cinghiara-porta-di-ferro-stretta.jpg" width="440" height="565" loading="lazy" alt="GVARDIA DE CINGHIARA PORTA DI FERRO STRETTA."><span class="cap">GVARDIA DE CINGHIARA PORTA DI FERRO STRETTA.</span><span class="at">image 153</span></a>
@@ -125,4 +125,53 @@ the library has placed in the public domain. The number under each is its page i
 <a href="https://www.digitale-sammlungen.de/en/view/bsb00024290">the library's viewer</a>.
 <br><br>© 2026 Paul Abrams. All rights reserved. <a href="mailto:paul@playwithswords.com">paul@playwithswords.com</a>
 </footer>
-</main></body></html>
+</main>
+<dialog class="lb" aria-label="Woodcut">
+<button class="lb-x" aria-label="Close">×</button>
+<button class="lb-prev" aria-label="Previous">‹</button>
+<figure><img alt=""><figcaption><span class="cap"></span><span class="at"></span></figcaption></figure>
+<button class="lb-next" aria-label="Next">›</button>
+</dialog>
+<script>
+(() => {
+  const links = [...document.querySelectorAll(".grid a")];
+  const lb = document.querySelector(".lb"), img = lb.querySelector("img");
+  const cap = lb.querySelector("figcaption .cap"), at = lb.querySelector("figcaption .at");
+  let i = 0;
+  const text = (a, c) => (a.querySelector("." + c) || {}).textContent || "";
+  function show(k) {
+    i = (k + links.length) % links.length;
+    const a = links[i], small = a.querySelector("img"), big = new Image();
+    img.src = small.currentSrc || small.src;
+    img.alt = small.alt;
+    cap.textContent = text(a, "cap");
+    at.textContent = text(a, "at");
+    big.onload = () => { if (links[i] === a) img.src = big.src; };
+    big.src = a.href;
+    for (const n of [i - 1, i + 1]) new Image().src = links[(n + links.length) % links.length].href;
+  }
+  links.forEach((a, k) => a.addEventListener("click", e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+    e.preventDefault();
+    show(k);
+    lb.showModal();
+  }));
+  lb.querySelector(".lb-prev").onclick = () => show(i - 1);
+  lb.querySelector(".lb-next").onclick = () => show(i + 1);
+  lb.querySelector(".lb-x").onclick = () => lb.close();
+  lb.addEventListener("click", e => { if (e.target === lb || e.target.tagName === "FIGURE") lb.close(); });
+  lb.addEventListener("keydown", e => {
+    if (e.key === "ArrowLeft") show(i - 1);
+    if (e.key === "ArrowRight") show(i + 1);
+  });
+  let x0 = null;
+  lb.addEventListener("touchstart", e => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, {passive: true});
+  lb.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 50) show(dx < 0 ? i + 1 : i - 1);
+    x0 = null;
+  });
+})();
+</script>
+</body></html>
