@@ -8,6 +8,17 @@
 <p>Every woodcut of the <i>Opera Nova</i> as it was first printed, in the order the book gives them and with the
 captions it prints. They are photographs of the copy in the Bayerische Staatsbibliothek in Munich. Nothing has been
 cleaned or redrawn. Where the book prints one woodblock twice, it is here twice. Press a picture to see it large.</p>
+<div class="card opening"><video src="woodcuts/opening.mp4" poster="woodcuts/opening.jpg" muted playsinline
+  preload="auto" aria-label="The title page of the Opera Nova, its ink coming up, then a slow look across it"></video></div>
+<script>
+(() => {
+  const v = document.querySelector(".opening video");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  v.removeAttribute("poster");
+  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { v.play(); o.disconnect(); } }, {threshold: .5}).observe(v);
+  v.addEventListener("click", () => { v.currentTime = 0; v.play(); });
+})();
+</script>
 
 <a class="card" href="woodcuts/opera-nova-woodcuts.pdf" target="_blank">
 <img src="woodcuts/card.jpg" alt="Three of the woodcuts: the title page, a guard of the two-handed sword and a dagger grip">
